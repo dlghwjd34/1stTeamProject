@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 816ba8cefa2833a40b1840b15b9e1a73
+timeCreated: 1487341088
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 103092
+  packageName: 'Modern ArchViz: Sea View'
+  packageVersion: 1.0
+  assetPath: Assets/ModernArchViz_SeaView/SeaViewArchViz/SeaViewPProfile_01.asset
+  uploadId: 290123
